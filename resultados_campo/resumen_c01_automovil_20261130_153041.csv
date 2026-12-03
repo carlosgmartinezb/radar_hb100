@@ -1,0 +1,4 @@
+clase,reales,detectados_ok,falsos_positivos,no_detectados_o_confundidos,precision,sensibilidad
+automovil,21,15,1,6,0.938,0.714
+persona,0,0,1,0,0.0,
+persona_corriendo,0,0,0,0,,

@@ -1,0 +1,6 @@
+real \ placa,automovil,persona,persona_corriendo,ninguno
+automovil,0,0,0,0
+persona,0,0,0,0
+persona_corriendo,0,0,17,3
+otro,0,0,0,0
+ninguno,0,0,2,0
