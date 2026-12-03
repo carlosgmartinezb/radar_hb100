@@ -1,0 +1,29 @@
+# Python / Spyder
+__pycache__/
+*.pyc
+.spyproject/
+.ipynb_checkpoints/
+
+# R / Shiny / Posit Connect (puede guardar datos de la cuenta)
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+
+# Datos crudos: van en Releases (dataset.zip). Se conservan los CSV de nivel superior.
+dataset/*/
+*.npy
+
+# Salidas de pruebas: los resultados finales se copian a resultados_campo/
+campo/
+campo_ensayos/
+prueba/
+
+# Generado por generar_referencia.py (se vuelve a crear)
+**/ventana_ref.h
+
+# Sistema y editores
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/

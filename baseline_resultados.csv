@@ -1,0 +1,7 @@
+modelo,split,exactitud,F1_macro
+A) arbol solo con la desviacion estandar,val,0.777,0.605
+A) arbol solo con la desviacion estandar,test,0.833,0.607
+B1) arbol de decision (17 caracteristicas),val,0.897,0.848
+B1) arbol de decision (17 caracteristicas),test,0.943,0.858
+B2) regresion logistica (17 caracteristicas),val,0.913,0.904
+B2) regresion logistica (17 caracteristicas),test,0.948,0.902
