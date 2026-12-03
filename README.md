@@ -3,7 +3,7 @@
 Sistema que detecta y clasifica **automóviles, personas caminando y personas corriendo** con un módulo radar Doppler HB100 y una ESP32-S3. El procesamiento y una red neuronal convolucional pequeña (TensorFlow Lite Micro, int8) corren **dentro de la placa**; además estima la **velocidad radial** del objeto. Una laptop solo registra los resultados y los muestra en un panel de Shiny.
 
 > Proyecto universitario (materia de Aprendizaje y Clasificación Automática, UASLP, Facultad de Ciencias).
-> Autores: _<tu nombre>_ y _<nombre de tu compañero>_.
+> Autores: _Carlos Gabriel Martínez Bravo_ y _Jared Francisco Moreno Sánchez_.
 
 ## Qué hace
 
@@ -106,13 +106,11 @@ Test: automóvil 13/13, persona 53/56, persona corriendo 15/16, ruido 106/107. *
 
 ### Resultados de campo
 
-_Pendiente: completar con `resumen_*.csv` y `matriz_*.csv` de la prueba de campo (carpeta `resultados_campo/`)._
-
 | Clase | Pasadas reales | Detectadas | Falsos positivos | Precisión | Sensibilidad |
 |---|---:|---:|---:|---:|---:|
-| automovil | | | | | |
-| persona | | | | | |
-| persona_corriendo | | | | | |
+| automovil |21|15|1|0.94|0.71|
+| persona |21|16|7|0.70|0.76|
+| persona_corriendo |20|17|2|0.90|0.85|
 
 Los eventos se cuentan de dos formas y se reportan ambas: la regla de la placa (probabilidad de 0.70 o más) y una regla por **corridas** (grupo de ventanas seguidas con objeto, clase por votación). Los parámetros de la segunda se fijaron antes de la prueba de campo y no se ajustaron con sus resultados.
 
