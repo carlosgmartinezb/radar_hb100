@@ -1,21 +1,110 @@
-MIT License
+# Licencia del Proyecto Radar HB100
 
 Copyright (c) 2026 Carlos Gabriel Martínez Bravo
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Esta licencia aplica al código, modelos, dataset, imágenes y documentación
+del proyecto Radar HB100 (en conjunto, el "Proyecto"), salvo los componentes
+de terceros, que se rigen por sus propias licencias.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Al descargar, copiar, modificar o utilizar el Proyecto, aceptas los términos
+de esta licencia. Si no estás de acuerdo, no utilices el Proyecto.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## 1. Uso gratuito
+
+Puedes usar, copiar, modificar y distribuir el Proyecto, y productos que lo
+integren, sin pagar regalías cuando el uso sea:
+
+a) académico, de enseñanza, investigación o personal, sin fines comerciales; o
+
+b) comercial, mientras los Ingresos Acumulados del Producto no superen
+   USD $50,000.
+
+En todos los casos debes conservar este aviso de copyright y de licencia, y
+dar atribución razonable a Carlos Gabriel Martínez Bravo en la documentación
+o pantalla de créditos del Producto, cuando exista.
+
+## 2. Regalía por uso comercial importante
+
+Si los Ingresos Acumulados de un Producto superan USD $50,000, deberás pagar
+una regalía del 5% sobre los ingresos del Producto que excedan ese umbral.
+
+Ejemplo: si un Producto genera USD $150,000 de ingresos acumulados, la
+regalía se calcula sobre USD $100,000 y equivale a USD $5,000.
+
+Como alternativa, antes de superar el umbral puedes negociar con el titular
+una licencia comercial distinta, por ejemplo un pago fijo sin regalía.
+
+## 3. Definiciones
+
+"Producto" es cualquier producto, servicio, aplicación, dispositivo o sistema
+que integre, incorpore o derive sustancialmente del Proyecto. Las versiones,
+actualizaciones y variantes del mismo Producto se consideran un solo Producto.
+
+"Ingresos" son los montos efectivamente recibidos por ventas, licencias,
+suscripciones, publicidad u otra explotación comercial del Producto, menos
+impuestos indirectos, reembolsos y comisiones de tiendas o plataformas de
+pago. Si el Proyecto es solo una parte del Producto, los Ingresos son los
+atribuibles razonablemente a la funcionalidad que aporta el Proyecto; si no
+es posible separarlos, se tomarán los ingresos totales del Producto.
+
+"Ingresos Acumulados" es la suma histórica de los Ingresos de un Producto,
+incluyendo los obtenidos por empresas afiliadas o sucesoras, para evitar
+dividir un mismo Producto con el fin de eludir el umbral.
+
+## 4. Reporte y pago
+
+Debes avisar al titular dentro de los 30 días siguientes a superar el umbral
+de USD $50,000. A partir de entonces, presentarás un reporte trimestral de
+ingresos y pagarás la regalía correspondiente dentro de los 30 días
+siguientes al cierre de cada trimestre, por el medio que acuerden las partes.
+
+Debes conservar registros razonables de ventas e ingresos durante al menos
+tres años. El titular podrá, una vez por año y con aviso previo, revisar o
+hacer revisar esos registros de forma confidencial para verificar la regalía.
+
+Contacto para avisos y licencias comerciales: carlosgmartinezb@gmail.com
+
+## 5. Distribución
+
+Puedes distribuir productos que integren el Proyecto conforme a esta licencia.
+No puedes vender, licenciar ni ofrecer el Proyecto por sí solo, o una versión
+sustancialmente equivalente, como producto, kit de desarrollo o servicio
+competidor, sin autorización escrita del titular. Compartirlo con fines
+académicos o personales, conservando esta licencia, sí está permitido.
+
+## 6. Propiedad y marcas
+
+El Proyecto sigue siendo propiedad de su titular. Esta licencia no transfiere
+la propiedad intelectual ni concede derechos sobre nombres, marcas o logos,
+salvo la atribución indicada en la sección 1. Las modificaciones que hagas
+son tuyas, pero su uso y distribución quedan sujetos a esta licencia cuando
+incorporen el Proyecto.
+
+## 7. Sin garantía
+
+EL PROYECTO SE ENTREGA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+IMPLÍCITA. EN LA MEDIDA PERMITIDA POR LA LEY, EL TITULAR NO SERÁ RESPONSABLE
+POR DAÑOS DERIVADOS DEL USO DEL PROYECTO.
+
+## 8. Terminación
+
+Si incumples esta licencia, tus derechos bajo ella terminan automáticamente.
+Si corriges el incumplimiento dentro de los 30 días siguientes a recibir un
+aviso, el titular podrá restablecerlos. Las regalías ya generadas siguen
+siendo exigibles aunque la licencia termine.
+
+## 9. Colaboración
+
+Si tu proyecto necesita integración, adaptación, soporte técnico o desarrollo
+adicional relacionado con el Proyecto, puedes contactar al titular en
+carlosgmartinezb@gmail.com. El titular podrá colaborar directamente en lo que
+implique el Proyecto, sujeto a disponibilidad y a un acuerdo separado entre
+las partes, que podrá incluir honorarios u otras condiciones. Contactar al
+titular o colaborar con él no concede, por sí solo, derechos comerciales
+distintos de los establecidos en esta licencia.
+
+## 10. Versiones anteriores
+
+Esta licencia aplica a las versiones del Proyecto publicadas bajo ella. No
+modifica los derechos que alguien haya obtenido sobre copias anteriores
+distribuidas bajo otra licencia, incluida la licencia MIT.

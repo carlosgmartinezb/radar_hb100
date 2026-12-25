@@ -134,4 +134,6 @@ Límites: mide solo la componente hacia el sensor (con 15° la subestima como m�
 
 ## Licencia
 
-Código bajo licencia MIT (ver `LICENSE`). El dataset se publica en Releases para uso académico, con atribución.
+El proyecto se publica bajo la licencia del archivo `LICENSE`: uso académico, personal y de investigación gratuito con atribución, y uso comercial gratuito hasta USD $50,000 de ingresos acumulados por producto. Por encima de ese umbral aplica una regalía del 5% sobre los ingresos excedentes, o una licencia comercial negociada.
+
+Para licencias comerciales, avisos o colaboración en proyectos que impliquen este trabajo, contacta a Carlos Gabriel Martínez Bravo en carlosgmartinezb@gmail.com. Si es necesario, puedo colaborar directamente en la integración, adaptación o desarrollo de lo que implique el proyecto, sujeto a acuerdo entre las partes.
