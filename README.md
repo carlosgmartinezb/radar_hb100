@@ -3,7 +3,7 @@
 Sistema que detecta y clasifica **automóviles, personas caminando y personas corriendo** con un módulo radar Doppler HB100 y una ESP32-S3. El procesamiento y una red neuronal convolucional pequeña (TensorFlow Lite Micro, int8) corren **dentro de la placa**; además estima la **velocidad radial** del objeto. Una laptop solo registra los resultados y los muestra en un panel de Shiny.
 
 > Proyecto universitario (materia de Aprendizaje y Clasificación Automática, UASLP, Facultad de Ciencias).
-> Autores: _Carlos Gabriel Martínez Bravo_ y _Jared Francisco Moreno Sánchez_.
+> Autor: _Carlos Gabriel Martínez Bravo_.
 
 ## Qué hace
 
