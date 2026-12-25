@@ -132,6 +132,10 @@ Límites: mide solo la componente hacia el sensor (con 15° la subestima como m�
 - El modelo no tiene clase "otro": motos, bicis o ropa moviéndose cerca se asignan a la clase más parecida. Pasar a pocos centímetros del sensor queda fuera de lo entrenado (1 a 4 m).
 - El `frame_id` de la placa se reinicia en cada arranque. Si se reutiliza el mismo `--sesion`, un `.npy` nuevo puede sobrescribir a uno anterior. Hay que cambiar el nombre de sesión en cada corrida.
 
+## Agradecimientos
+
+A Jared Francisco Moreno Sánchez, por acompañar y apoyar en las pruebas de campo y en la recolección de muestras.
+
 ## Licencia
 
 El proyecto se publica bajo la licencia del archivo `LICENSE`: uso académico, personal y de investigación gratuito con atribución, y uso comercial gratuito hasta USD $50,000 de ingresos acumulados por producto. Por encima de ese umbral aplica una regalía del 5% sobre los ingresos excedentes, o una licencia comercial negociada.
