@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+# Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+# Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 """
 registrar_campo.py - Lee la ESP32-S3 (firmware radar_clasificador.ino) por USB y:
   1) guarda TODAS las ventanas clasificadas en campo/ventanas_<sesion>_<fecha>.csv

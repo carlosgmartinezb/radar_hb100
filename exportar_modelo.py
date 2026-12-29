@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+# Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+# Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 """
 exportar_modelo.py - Prepara el modelo int8 para la ESP32-S3.
 Crea la carpeta prueba_modelo/ con:
@@ -16,6 +20,11 @@ import numpy as np
 import tensorflow as tf
 from procesamiento import espectrograma
 
+CREDITO_C = (
+    "// Copyright (c) 2026 Carlos Gabriel Martínez Bravo\n"
+    "// Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100\n"
+    "// Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.\n\n"
+)
 MODELO = "modelo_int8.tflite"
 CARPETA = "prueba_modelo"
 os.makedirs(CARPETA, exist_ok=True)
@@ -49,11 +58,11 @@ except Exception as e:
 # 3) Cabeceras de C
 datos = open(MODELO, "rb").read()
 with open(os.path.join(CARPETA, "modelo_data.h"), "w") as f:
-    f.write("#pragma once\n")
+    f.write(CREDITO_C + "#pragma once\n")
     f.write(f"alignas(16) const unsigned char modelo_tflite[] = {{{','.join(str(b) for b in datos)}}};\n")
     f.write(f"const unsigned int modelo_tflite_len = {len(datos)};\n")
 with open(os.path.join(CARPETA, "ref_modelo.h"), "w") as f:
-    f.write("#pragma once\n")
+    f.write(CREDITO_C + "#pragma once\n")
     f.write(f"#define N_CLASES {len(clases)}\n")
     f.write("static const char* NOMBRES[N_CLASES] = {" + ",".join(f'"{c}"' for c in clases) + "};\n")
     f.write("static const float REF_PROB[N_CLASES] = {" + ",".join(f"{p:.6f}f" for p in prob) + "};\n")

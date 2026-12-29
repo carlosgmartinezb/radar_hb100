@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+# Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+# Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 # app.R - Panel en tiempo real del radar HB100 + ESP32-S3 (versión mejorada).
 # Lee los archivos que escribe registrar_campo.py (carpeta "campo", al lado de esta carpeta).
 # Uso: desde la carpeta radar_hb100 ->  shiny::runApp("app_shiny_radar")

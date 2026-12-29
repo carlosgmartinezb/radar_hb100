@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+# Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+# Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 """
 procesamiento.py - Preprocesamiento de una ventana del radar.
 El MISMO calculo tiene que correr en la ESP32-S3 (ver pasos abajo).

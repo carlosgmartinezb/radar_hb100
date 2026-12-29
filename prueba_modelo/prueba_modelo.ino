@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+// Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+// Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 // prueba_modelo.ino - Corre el modelo int8 en la ESP32-S3 con la ventana de prueba y lo compara con Python.
 // Requiere la libreria "Chirale_TensorFlowLite" (Administrador de bibliotecas).
 // Placa: ESP32S3 Dev Module, USB CDC On Boot: Enabled. Monitor Serie a 115200.

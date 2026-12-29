@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+// Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+// Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 // preproc.h - Preprocesamiento del radar en C. Equivale a procesamiento.py (NumPy):
 //   1) quitar la media de la ventana  2) 64 tramos de 256 muestras con salto de 128
 //   3) ventana de Hann + FFT, bins 0..63 (0-1.97 kHz)  4) a dB  5) restar la media y dividir entre 20

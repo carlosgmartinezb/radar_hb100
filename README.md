@@ -136,6 +136,17 @@ Límites: mide solo la componente hacia el sensor (con 15° la subestima como m�
 
 A Jared Francisco Moreno Sánchez, por acompañar y apoyar en las pruebas de campo y en la recolección de muestras.
 
+## Cómo citar
+
+Si usas este proyecto en un trabajo, producto o publicación, da crédito así:
+
+> Carlos Gabriel Martínez Bravo, *Radar Doppler HB100 + ESP32-S3:
+> clasificación de objetos en el borde*, 2026.
+> https://github.com/carlosgmartinezb/radar_hb100
+
+También puedes usar el botón **Cite this repository** de GitHub, generado
+desde el archivo `CITATION.cff`.
+
 ## Licencia
 
 El proyecto se publica bajo la licencia del archivo `LICENSE`: uso académico, personal y de investigación gratuito con atribución, y uso comercial gratuito hasta USD $50,000 de ingresos acumulados por producto. Por encima de ese umbral aplica una regalía del 5% sobre los ingresos excedentes, o una licencia comercial negociada.

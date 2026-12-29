@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si usas este proyecto, por favor cítalo así."
+title: "Radar Doppler HB100 + ESP32-S3: clasificación de objetos en el borde"
+authors:
+  - family-names: "Martínez Bravo"
+    given-names: "Carlos Gabriel"
+repository-code: "https://github.com/carlosgmartinezb/radar_hb100"
+license: "LicenseRef-RadarHB100"
+abstract: "Sistema de bajo costo con sensor Doppler HB100 y ESP32-S3 que clasifica automóviles, personas caminando y corriendo con una CNN int8 en la placa y estima velocidad radial."
+keywords:
+  - HB100
+  - Doppler
+  - ESP32-S3
+  - TinyML
+  - clasificación en el borde

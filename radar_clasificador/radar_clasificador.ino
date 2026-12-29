@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+// Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+// Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 // radar_clasificador.ino - ESP32-S3 + HB100: muestrea a 8 kHz y CLASIFICA cada ventana de 1.04 s en la placa.
 //
 // El muestreo es el mismo de radar_captura.ino (nucleo 1). En lugar de enviar la ventana por USB,

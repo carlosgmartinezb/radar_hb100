@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+# Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+# Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 """
 espectro_reposo.py
 Compara el espectro promedio de las ventanas de REPOSO segun la sesion de la que vienen

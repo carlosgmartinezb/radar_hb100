@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+# Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+# Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 """
 calibrar_velocidad.py - Calibra la estimacion de velocidad con TU dataset.
   1) Mide el perfil del ruido de reposo (el ruido real tiene mucha mas energia en bajas frecuencias que en altas)
@@ -14,6 +18,11 @@ import pandas as pd
 from procesamiento import espectrograma
 
 RUTA = "dataset"
+CREDITO_C = (
+    "// Copyright (c) 2026 Carlos Gabriel Martínez Bravo\n"
+    "// Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100\n"
+    "// Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.\n\n"
+)
 SALIDA = os.path.join("radar_clasificador", "perfil_ruido.h")
 F_BIN_HZ, F0_HZ, C_MS = 31.25, 10.525e9, 299792458.0
 BIN_MIN, EXCL = 2, (31, 33)
@@ -49,7 +58,7 @@ if __name__ == "__main__":
 
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     with open(SALIDA, "w") as f:
-        f.write("// Generado por calibrar_velocidad.py\n#pragma once\n#define PP_TIENE_PERFIL\n")
+        f.write(CREDITO_C + "// Generado por calibrar_velocidad.py\n#pragma once\n#define PP_TIENE_PERFIL\n")
         f.write("static const float PP_PERFIL_RUIDO[64] = {" + ",".join(f"{v:.6g}f" for v in perfil) + "};\n")
     print("Guardado:", SALIDA)
 

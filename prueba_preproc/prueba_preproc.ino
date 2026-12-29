@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+// Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+// Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 // prueba_preproc.ino - Compara el preprocesamiento en C (preproc.h) contra la referencia de Python.
 // Arduino IDE: Placa ESP32S3 Dev Module, Tools > USB CDC On Boot: Enabled. Abre el Monitor Serie a 115200.
 // Esta carpeta debe llamarse prueba_preproc y contener: prueba_preproc.ino, preproc.h, ventana_ref.h

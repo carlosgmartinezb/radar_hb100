@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Carlos Gabriel Martínez Bravo
+// Proyecto Radar HB100 - https://github.com/carlosgmartinezb/radar_hb100
+// Licencia: ver el archivo LICENSE del repositorio. Se requiere atribución.
+
 // radar_captura.ino  -  ESP32-S3 + HB100 (con LM358)
 //
 // Muestrea GPIO1 a 8 kHz y envia ventanas de 8320 muestras (1.04 s) por USB.
