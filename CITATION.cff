@@ -5,7 +5,7 @@ authors:
   - family-names: "Martínez Bravo"
     given-names: "Carlos Gabriel"
 repository-code: "https://github.com/carlosgmartinezb/radar_hb100"
-license: "LicenseRef-RadarHB100"
+license: "Apache-2.0"
 abstract: "Sistema de bajo costo con sensor Doppler HB100 y ESP32-S3 que clasifica automóviles, personas caminando y corriendo con una CNN int8 en la placa y estima velocidad radial."
 keywords:
   - HB100

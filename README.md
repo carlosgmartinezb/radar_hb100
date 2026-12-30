@@ -149,6 +149,13 @@ desde el archivo `CITATION.cff`.
 
 ## Licencia
 
-El proyecto se publica bajo la licencia del archivo `LICENSE`: uso académico, personal y de investigación gratuito con atribución, y uso comercial gratuito hasta USD $50,000 de ingresos acumulados por producto. Por encima de ese umbral aplica una regalía del 5% sobre los ingresos excedentes, o una licencia comercial negociada.
+Copyright 2026 Carlos Gabriel Martínez Bravo.
 
-Para licencias comerciales, avisos o colaboración en proyectos que impliquen este trabajo, contacta a Carlos Gabriel Martínez Bravo en carlosgmartinezb@gmail.com. Si es necesario, puedo colaborar directamente en la integración, adaptación o desarrollo de lo que implique el proyecto, sujeto a acuerdo entre las partes.
+El proyecto se publica bajo la **Apache License 2.0** (archivo `LICENSE`):
+uso, copia, modificación y distribución libres, incluido el uso comercial,
+conservando los avisos de copyright y atribución y el contenido del archivo
+`NOTICE`, que incluye el crédito y el enlace a este repositorio.
+
+Para colaboración en integración, adaptación o desarrollo relacionado con
+este trabajo, contacta a Carlos Gabriel Martínez Bravo en
+carlosgmartinezb@gmail.com, sujeto a acuerdo entre las partes.
